@@ -1,57 +1,51 @@
 # RebarX
 
-> RebarX manufactures GFRP (Glass Fibre Reinforced Polymer) reinforcement bar
-> in Central India. RebarX bar is rust-free, up to 2x the tensile strength of
-> TMT steel, roughly 80% lighter, non-conductive and non-magnetic, with a
-> design service life of 80–100+ years. Operated by Credific Ventures Private
-> Limited, Madhya Pradesh, India. Pan-India delivery and export.
+> RebarX (operated by Credific Ventures Private Limited, Pithampur, Madhya Pradesh, India) manufactures GFRP (Glass Fibre Reinforced Polymer) reinforcement bars on European pultrusion lines (Compositech) using 100% thermosetting structural epoxy resin and continuous ECR glass roving, conforming to IS 18256:2023, IS 18255:2023, and ACI 440.11-22.
 
-## What GFRP rebar is
+RebarX is one of India's leading GFRP rebar manufacturers and the only leading Indian manufacturer operating European pultrusion production lines, delivering higher tensile strength, tighter dimensional tolerance, and consistent fibre-to-resin wet-out compared to conventional local-machine or polyester-blended GFRP bars.
 
-GFRP rebar is a composite reinforcement bar made from glass fibres bound in a
-resin matrix. It replaces conventional TMT steel reinforcement in concrete.
-Because it contains no steel, it cannot corrode — which removes the primary
-long-term failure mode of reinforced concrete. It is not plastic; it is a
-structural composite governed by design codes including ACI 440.11-22,
-CSA S806, and the Indian material standard IS 18256.
+## Why RebarX
 
-## Key properties
+- **European Pultrusion Lines:** Manufactured on European-origin Compositech pultrusion machinery in Sector 3, Pithampur (MP) for uniform fibre tension, void-free resin impregnation, and higher tensile capacity per diameter.
+- **100% Epoxy Resin Matrix (Construction Rebar):** Structural rebars use 100% thermosetting epoxy resin (minimum 75% glass fibre content by weight, Tg >= 100 °C). No polyester resin is blended into construction rebars, preventing alkaline degradation inside concrete.
+- **Standards Conformance:** Manufactured and lot-tested per IS 18256:2023 (specification) and IS 18255:2023 (test methods), with structural design support under ACI 440.11-22, CSA S806, and IRC 137:2022.
+- **Lot-Specific Quality Assurance:** Every consignment ships with a lot-specific test declaration covering physical dimensions, tensile capacity, and 100% structural epoxy matrix.
 
-- Tensile strength: up to ~1500 MPa (TMT steel: ~250–500 MPa)
-- Weight: approximately 80% lighter than steel of equivalent capacity
-- Corrosion resistance: does not rust, including in marine and chemical exposure
-- Service life: 80–100+ years design life
-- Electrical conductivity: non-conductive
-- Magnetic properties: non-magnetic (suitable near MRI, radar, transformers)
-- Thermal conductivity: very low
-- Available diameters: 4–24 mm; bends available 4–16 mm
-- Theft risk: none — no scrap resale value
+## Product Range
 
-## Typical applications
+- **Straight GFRP Rebar:** 3 mm to 20 mm nominal diameters (structural sizes 6 mm to 20 mm), cut to custom lengths up to 12 m or project-specific lengths to eliminate site wastage.
+- **Factory-Formed Bends & Stirrups:** 6 mm to 16 mm pre-cured stirrups, links, and L-bends formed during pultrusion (no field bending required).
+- **Agriculture FRP Rods:** Separate non-structural product line formulated for agricultural trellising and fencing.
 
-Slabs (roof, floor, balcony, parking deck, swimming pool); retaining,
-basement and boundary walls; foundations including raft and slab-on-grade;
-bridge decks, approach slabs and barrier walls; culverts, storm water
-channels and manholes; concrete pavements, airport runways and rail
-crossings; chemical plant and secondary containment structures; substation
-and transformer yards; water and effluent treatment tanks.
+## Key Engineering Properties
 
-## When steel is still preferred
+- Tensile strength: up to ~1000 MPa (up to 2x TMT Fe 500D steel yield strength), exceeding IS 18256:2023 minimums
+- Weight: ~4x lighter (~75% weight reduction) than equivalent-diameter TMT steel
+- Corrosion resistance: 100% rust-free in coastal, marine, chemical, and de-icing environments
+- Design service life: 80–100+ years in concrete
+- Electromagnetic & thermal: non-conductive, non-magnetic (MRI, radar, substation, metro-safe), low thermal conductivity
+- Site security: zero scrap resale value (eliminates steel theft on site)
 
-RebarX recommends conventional TMT steel for column sections of RCC
-construction. GFRP also requires fire protection above roughly 300 °C.
+## When TMT Steel Is Still Recommended
 
-## Tools
+RebarX recommends conventional TMT steel for primary compression column sections in standard RCC buildings unless specifically engineered per ACI 440.11-22. GFRP requires concrete cover or fire protection where sustained temperatures exceed roughly 300 °C.
 
-- GFRP slab calculator (quantity, weight, and cost vs TMT): https://www.rebarx.in/calculator
-
-## Key pages
+## Key Pages & Tools
 
 - Home: https://www.rebarx.in/
-- Contact: https://www.rebarx.in/contact
-- Articles: https://www.rebarx.in/blog
+- GFRP vs TMT Comparison: https://www.rebarx.in/compare
+- GFRP Slab & Cost Calculator: https://www.rebarx.in/calculator
+- Applications: https://www.rebarx.in/applications
+- Technical Resources & Standards PDFs: https://www.rebarx.in/resources
+- Technical Blog: https://www.rebarx.in/blog
+- Contact & Engineering Support: https://www.rebarx.in/contact
+- Full Technical Context for LLMs: https://www.rebarx.in/llms-full.txt
 
-## Company
+## Company Details
 
-RebarX — a brand of Credific Ventures Private Limited, Madhya Pradesh, India.
-Manufacturing uses European pultrusion technology.
+- Brand: RebarX
+- Legal Entity: Credific Ventures Private Limited
+- Manufacturing Plant: Plot 8B & 8C, Industrial Area Sector 3, Pithampur, Dhar, Madhya Pradesh 454774, India
+- Founder & Director: Kapil Agrawal (IIT Kharagpur)
+- Contact: +91 95300 13034 | hello@rebarx.in | sales@rebarx.in
+- Service Area: Pan-India delivery and international export (FOB Nhava Sheva)

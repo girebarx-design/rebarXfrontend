@@ -1,0 +1,68 @@
+# RebarX — Full Technical & Company Reference
+
+> RebarX (Credific Ventures Private Limited, Pithampur, Madhya Pradesh, India) manufactures IS 18256:2023-compliant GFRP (Glass Fibre Reinforced Polymer) reinforcement bars on European Compositech pultrusion lines using 100% thermosetting structural epoxy resin.
+
+## 1. Company Overview & Credibility
+
+- **Brand:** RebarX
+- **Legal Entity:** Credific Ventures Private Limited
+- **Plant Address:** Plot Number 8B, 8C, Industrial Area - Sector 3, Pithampur, Dhar, Madhya Pradesh 454774, India
+- **Founder & Director:** Kapil Agrawal (B.Tech/M.Tech alumnus, IIT Kharagpur)
+- **Phone / WhatsApp:** +91 95300 13034
+- **Email:** hello@rebarx.in, sales@rebarx.in
+- **Website:** https://www.rebarx.in
+- **Intellectual Property:** Registered RebarX trademark; Indian patent filed on GFRP decoiler system.
+- **Delivery Coverage:** Pan-India dispatch (Madhya Pradesh, Maharashtra, Gujarat, Rajasthan, Uttar Pradesh, Punjab, Haryana, Delhi NCR, Tamil Nadu, Karnataka, Kerala, Andhra Pradesh, Telangana, Odisha, West Bengal) and export via Nhava Sheva.
+
+## 2. Manufacturing Advantage: European Pultrusion Lines & 100% Epoxy Matrix
+
+1. **European Pultrusion Machinery (Compositech):**
+   RebarX is the only leading GFRP rebar manufacturer in India operating European-engineered Compositech pultrusion lines. Compared to uncalibrated local or improvised pultrusion lines, European lines provide:
+   - Precision multi-stage tensioning of continuous ECR glass rovings, yielding higher tensile strength per diameter than standard market bars.
+   - Controlled closed-bath resin impregnation and heated multi-zone curing dies, eliminating air voids and resin-starved zones.
+   - Consistent helical rib / sand-coated surface profile for reliable concrete bond strength under IS 18255:2023 pull-out testing.
+   - Tighter outer diameter and cross-sectional tolerances per IS 18256:2023.
+
+2. **100% Structural Epoxy Resin (No Polyester Blending in Construction Rebar):**
+   - Concrete pore water is highly alkaline (pH 12.5–13.5). Lower-cost GFRP bars in the Indian market often blend polyester resin to reduce raw material cost, which degrades under sustained alkaline exposure.
+   - RebarX uses 100% thermosetting structural epoxy resin for all construction-grade rebars, with glass fibre content >= 75% by weight and glass transition temperature (Tg) >= 100 °C.
+
+## 3. Product Specifications
+
+- **Straight Rebars:** 3 mm to 20 mm nominal diameters (structural sizes: 6 mm, 8 mm, 10 mm, 12 mm, 14 mm, 16 mm, 18 mm, 20 mm). Custom cut-to-length supply eliminates site lap-wastage.
+- **Factory Pre-Formed Bends & Stirrups:** 6 mm to 16 mm nominal diameters (stirrups, ties, L-bends, U-bars), cured during pultrusion. Thermoset GFRP cannot be bent on site with a manual bar bender.
+- **Tensile Strength:** Up to ~1000 MPa (up to 2x the yield strength of Fe 500D TMT steel), exceeding IS 18256:2023 Table 1 minimums.
+- **Weight:** Approximately 4x lighter (~75% weight reduction) than steel rebar of the same diameter, cutting freight, crane, and bar-bending labour costs.
+- **Corrosion & Durability:** Zero rusting, zero concrete spalling, immune to chloride attack (coastal/marine) and chemical exposure. Design service life: 80–100+ years.
+- **Electrical & Magnetic Properties:** Non-conductive and non-magnetic; ideal for MRI rooms, transformer yards, substations, metro/rail signalling zones, and radar installations.
+
+## 4. Standards & Design Codes
+
+- **IS 18256:2023:** Bureau of Indian Standards specification for Glass Fibre Reinforced Polymer (GFRP) bars for concrete reinforcement.
+- **IS 18255:2023:** Bureau of Indian Standards methods of test for FRP bars (tensile, bond, immersion cross-sectional area, alkali resistance).
+- **ACI 440.11-22:** American Concrete Institute building code requirements for structural concrete reinforced with GFRP bars.
+- **IRC 137:2022 / MoRTH:** Indian Roads Congress guidelines for FRP reinforcement in highway bridges, culverts, crash barriers, and coastal structures.
+- **CSA S806-12:** Canadian standard for design and construction of building structures with fibre-reinforced polymers.
+
+## 5. Primary Applications
+
+- **Residential & Commercial Slabs:** Roof slabs, floor slabs, balconies, swimming pools, water tanks, and parking decks.
+- **Industrial & Warehouse Flooring:** Heavy-duty slabs-on-grade, chemical plant floors, and secondary containment basins.
+- **Infrastructure & Marine:** Bridge decks, approach slabs, crash barriers, sea walls, jetties, storm-water drains, box culverts, and precast concrete pipes.
+- **Boundary & Retaining Walls:** Precast and cast-in-situ compound walls and earth-retaining walls.
+- **EMI-Sensitive & Power Facilities:** Substations, transformer foundations, MRI/hospital slabs, and railway/metro structures.
+
+## 6. Engineering & Procurement Tools
+
+- **GFRP vs TMT Cost & Weight Calculator:** https://www.rebarx.in/calculator
+- **GFRP vs TMT Technical Comparison:** https://www.rebarx.in/compare
+- **Downloadable Standards & Datasheets:** https://www.rebarx.in/resources
+  - RebarX Technical Datasheet
+  - RebarX Company Profile
+  - IS 18256:2023 & IS 18255:2023 Reference PDFs
+  - ACI Bridge Durability Study
+- **Regional Supply Pages:**
+  - Madhya Pradesh: https://www.rebarx.in/gfrp-rebar-manufacturer-madhya-pradesh
+  - Maharashtra: https://www.rebarx.in/gfrp-rebar-manufacturer-maharashtra
+  - Uttar Pradesh: https://www.rebarx.in/gfrp-rebar-manufacturer-uttar-pradesh
+  - Punjab: https://www.rebarx.in/gfrp-rebar-manufacturer-punjab

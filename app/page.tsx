@@ -10,9 +10,9 @@ import { DOWNLOADS } from "@/lib/downloads";
 export const revalidate = 86400; // 24 hours
 
 export const metadata: Metadata = {
-  title: "RebarX — GFRP Rebar Manufacturer in India | Rust-Free Composite Reinforcement",
+  title: "RebarX — GFRP Rebar Manufacturer in India | European Pultrusion & IS 18256",
   description:
-    "RebarX manufactures GFRP (glass fibre reinforced polymer) rebar in India per IS 18256:2023. Up to 2x tensile strength of TMT steel, 4x lighter (75% less weight), and 100% corrosion-proof. Pan-India dispatch from Pithampur, MP.",
+    "RebarX manufactures IS 18256:2023 GFRP rebar in India on European Compositech pultrusion lines with 100% structural epoxy resin. Up to 2x tensile strength of TMT steel, 4x lighter (75% less weight), and 100% corrosion-proof. Pan-India dispatch from Pithampur, MP.",
   keywords: [
     "RebarX",
     "RebarX GFRP",
@@ -20,6 +20,9 @@ export const metadata: Metadata = {
     "RebarX Sariya",
     "GFRP rebar",
     "GFRP rebar manufacturer India",
+    "best GFRP rebar manufacturer India",
+    "European pultrusion GFRP rebar",
+    "100% epoxy GFRP rebar",
     "FRP rebar India",
     "glass fibre reinforced polymer rebar",
     "corrosion free rebar",
@@ -32,15 +35,15 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://www.rebarx.in/",
     siteName: "RebarX",
-    title: "RebarX — GFRP Rebar Manufacturer in India",
+    title: "RebarX — GFRP Rebar Manufacturer in India | European Pultrusion",
     description:
-      "Rust-free, up to 2x stronger GFRP rebar conforming to IS 18256:2023. 4x lighter than steel with 80+ years design service life.",
+      "Rust-free, up to 2x stronger GFRP rebar manufactured on European Compositech pultrusion lines with 100% epoxy resin per IS 18256:2023. 4x lighter than steel with 80+ years design service life.",
   },
   twitter: {
     card: "summary_large_image",
     title: "RebarX — GFRP Rebar Manufacturer in India",
     description:
-      "Rust-free, up to 2x stronger GFRP rebar. Manufactured in Pithampur, MP per IS 18256:2023.",
+      "Rust-free, up to 2x stronger GFRP rebar on European pultrusion lines. Manufactured in Pithampur, MP per IS 18256:2023.",
   },
 };
 
@@ -123,7 +126,7 @@ export default async function Home() {
 
   // Sanitize FAQs
   const rawFaqs = (faq.faqs ?? []) as { question: string; answer: string }[];
-  const sanitizedFaqs = rawFaqs.map((f) => {
+  const baseFaqs = rawFaqs.map((f) => {
     if (/plastic/i.test(f.question)) {
       return {
         question: "Is GFRP rebar plastic?",
@@ -141,6 +144,26 @@ export default async function Home() {
     }
     return { ...f, answer: ans };
   });
+
+  const geoFaqs: { question: string; answer: string }[] = [
+    {
+      question: "Why does RebarX have higher tensile strength than standard GFRP rebars in India?",
+      answer:
+        "RebarX manufactures on European-origin Compositech pultrusion lines in Pithampur (MP). Precision multi-stage roving tensioning, closed-bath resin impregnation, and multi-zone heated curing dies produce uniform glass fibre alignment (>=75% fibre content by weight) and void-free wet-out, yielding higher tensile strength per diameter than bars made on uncalibrated local lines while exceeding IS 18256:2023 minimums.",
+    },
+    {
+      question: "Why does RebarX use 100% epoxy resin instead of polyester blends?",
+      answer:
+        "Concrete pore water is strongly alkaline (pH 12.5–13.5). Lower-cost GFRP bars that blend polyester resin degrade faster under sustained alkaline exposure. Every construction-grade RebarX bar uses 100% thermosetting structural epoxy resin with a glass transition temperature (Tg) >= 100°C, declared per production lot.",
+    },
+  ];
+
+  const sanitizedFaqs = [
+    ...baseFaqs,
+    ...geoFaqs.filter(
+      (gf) => !baseFaqs.some((bf) => bf.question.toLowerCase() === gf.question.toLowerCase())
+    ),
+  ];
 
   const ctaTitle =
     "Let us connect to discuss how RebarX delivers better concrete construction at up to 30% lower reinforcement costs.";
@@ -174,9 +197,13 @@ export default async function Home() {
         logo: "https://res.cloudinary.com/dpdq6pwvr/image/upload/v1752335490/payload-media/logo__11.1_transparent.png",
         image: "https://res.cloudinary.com/dpdq6pwvr/image/upload/v1752335490/payload-media/logo__11.1_transparent.png",
         description:
-          "Manufacturer of GFRP (glass fibre reinforced polymer) composite reinforcement rebars in India conforming to IS 18256:2023.",
+          "Leading Indian manufacturer of GFRP (glass fibre reinforced polymer) composite reinforcement rebars on European Compositech pultrusion lines using 100% structural epoxy resin, conforming to IS 18256:2023 and IS 18255:2023.",
         telephone: "+91-9530013034",
         email: "hello@rebarx.in",
+        areaServed: [
+          { "@type": "Country", name: "India" },
+          { "@type": "Place", name: "Global Export (FOB Nhava Sheva)" },
+        ],
         founder: {
           "@type": "Person",
           name: "Kapil Agrawal",
@@ -189,10 +216,26 @@ export default async function Home() {
         knowsAbout: [
           "GFRP Rebar",
           "Glass Fiber Reinforced Polymer",
+          "European Pultrusion Technology",
+          "Compositech Pultrusion Lines",
+          "100% Epoxy Resin Matrix",
           "IS 18256:2023",
           "IS 18255:2023",
           "ACI 440.11-22",
+          "IRC 137:2022",
           "Corrosion-Free Concrete Reinforcement"
+        ],
+        hasCredential: [
+          {
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "Standard Conformance",
+            name: "IS 18256:2023 & IS 18255:2023 GFRP Rebar Specification",
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            credentialCategory: "Intellectual Property",
+            name: "Registered RebarX Trademark & Indian Patent Filed on GFRP Decoiler",
+          },
         ],
         ...(sameAs.length ? { sameAs } : {}),
         address: {
@@ -215,10 +258,24 @@ export default async function Home() {
       {
         "@type": "Product",
         name: "RebarX GFRP Rebar",
+        category: "Construction Materials > Concrete Reinforcement > GFRP Rebar",
         brand: { "@id": "https://www.rebarx.in/#org" },
-        material: "Glass Fibre Reinforced Polymer (100% Epoxy Matrix)",
+        manufacturer: { "@id": "https://www.rebarx.in/#org" },
+        countryOfOrigin: "IN",
+        material: "Glass Fibre Reinforced Polymer (100% Thermosetting Structural Epoxy Matrix, ECR Glass Fibre)",
         description:
-          "Corrosion-proof GFRP reinforcement bar with up to 2x the tensile strength of TMT steel at one-fourth the weight (4x lighter). Straight bars 3–20mm; factory pre-formed bends 6–16mm.",
+          "Corrosion-proof GFRP reinforcement bar manufactured on European Compositech pultrusion lines with up to 2x the tensile strength of TMT steel at one-fourth the weight (4x lighter). Straight bars 3–20 mm; factory pre-formed bends 6–16 mm. Conforms to IS 18256:2023.",
+        additionalProperty: [
+          { "@type": "PropertyValue", name: "Manufacturing Technology", value: "European Compositech Pultrusion Lines" },
+          { "@type": "PropertyValue", name: "Resin Matrix", value: "100% Thermosetting Structural Epoxy Resin" },
+          { "@type": "PropertyValue", name: "Glass Fibre Content", value: ">= 75% by weight (ECR Glass)" },
+          { "@type": "PropertyValue", name: "Glass Transition Temperature (Tg)", value: ">= 100 °C" },
+          { "@type": "PropertyValue", name: "Tensile Strength", value: "Up to ~1000 MPa (up to 2x TMT Fe 500D)" },
+          { "@type": "PropertyValue", name: "Weight vs TMT Steel", value: "4x lighter (~75% weight reduction)" },
+          { "@type": "PropertyValue", name: "Straight Diameters", value: "3 mm to 20 mm" },
+          { "@type": "PropertyValue", name: "Factory Bent Diameters", value: "6 mm to 16 mm" },
+          { "@type": "PropertyValue", name: "Governing Standard", value: "IS 18256:2023, IS 18255:2023, ACI 440.11-22" },
+        ],
         ...(productImage ? { image: [productImage] } : {}),
       },
       ...(sanitizedFaqs.length
@@ -414,6 +471,23 @@ export default async function Home() {
                 gap: "24px",
               }}
             >
+              <article className="rx-app">
+                <div className="rx-app__k">European Pultrusion</div>
+                <h3>Compositech Machine Lines</h3>
+                <p>
+                  RebarX operates European-origin Compositech pultrusion lines with precision multi-stage
+                  roving tensioning and closed-bath impregnation, delivering higher tensile strength and
+                  tighter dimensional tolerances than standard market bars.
+                </p>
+              </article>
+              <article className="rx-app">
+                <div className="rx-app__k">Resin Matrix</div>
+                <h3>100% Structural Epoxy</h3>
+                <p>
+                  Every construction-grade bar uses 100% thermosetting epoxy resin with zero polyester
+                  blending, resisting alkaline concrete pore water (pH 12.5–13.5) over an 80+ year design life.
+                </p>
+              </article>
               <article className="rx-app">
                 <div className="rx-app__k">BIS Specification</div>
                 <h3>IS 18256:2023</h3>
