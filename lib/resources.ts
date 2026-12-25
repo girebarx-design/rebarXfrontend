@@ -11,7 +11,7 @@ export const COMPANY_DOCS = [
     href: "/downloads/RebarX-GFRP-Technical-Datasheet.pdf",
     label: "RebarX Technical Datasheet",
     blurb: "Mechanical properties, sizes, tolerances and compliance data.",
-    meta: "PDF · 0.5 MB",
+    meta: "PDF · 0.3 MB",
   },
 ] as const;
 
